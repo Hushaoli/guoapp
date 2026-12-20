@@ -1,0 +1,4 @@
+-keep class com.github.catvod.** { *; }
+-keep class is.xyz.mpv.** { *; }
+-keep class dev.jdtech.mpv.** { *; }
+-dontwarn com.github.catvod.**
